@@ -131,7 +131,6 @@ export default function ItalianRestaurantPage() {
                         ]}
                         textboxLayout="default"
                         useInvertedBackground={true}
-                        mediaAnimation="slide-up"
                     />
                 </div>
 
