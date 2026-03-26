@@ -58,7 +58,7 @@ export default function ItalianRestaurantPage() {
                         buttonAnimation="slide-up"
                         imageSrc="https://img.b2bpic.net/premium-photo/tasted-famous-italian-food_119101-260.jpg?id=6608694"
                         imageAlt="Elegant Italian restaurant dining room"
-                        mediaAnimation="slide-up"
+
                     />
                 </div>
 
