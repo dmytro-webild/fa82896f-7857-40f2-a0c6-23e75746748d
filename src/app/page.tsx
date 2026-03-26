@@ -56,7 +56,7 @@ export default function ItalianRestaurantPage() {
                             { text: "View Menu", href: "menu" }
                         ]}
                         buttonAnimation="slide-up"
-                        imageSrc="https://img.b2bpic.net/premium-photo/tasted-famous-italian-food_119101-260.jpg?id=6608694"
+                        imageSrc="http://img.b2bpic.net/free-photo/top-view-table-full-food_23-2149209253.jpg?id=21088367"
                         imageAlt="Elegant Italian restaurant dining room"
 
                     />
